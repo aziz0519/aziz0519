@@ -88,7 +88,7 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aziz0519&theme=gruvbox&show_icons=true&hide_border=true&count_private=true)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=aziz0519&theme=gruvbox)]
+![GitHub Streak](https://streak-stats.demolab.com/?user=aziz0519&theme=gruvbox&hide_border_true&count_private=true)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=gruvbox&hide_border=true)
 
