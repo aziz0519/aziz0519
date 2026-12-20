@@ -86,9 +86,7 @@
 
 # Github Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aziz0519&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aziz0519&theme=gruvbox&show_icons=true&hide_border=true&count_private=true)
 
-[![Aziz's WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=aziz0519)](https://wakatime.com/@alan)
-
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=tokoyonight)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)
 
