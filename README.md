@@ -1,10 +1,10 @@
 # Hello World! I'm Aziz Budiman from sunny Singapore 👋
 
-* Thank you for visiting my Github portfolio. I am a former Math educator turned Digital Innovation & Solutions Leader 
-* I have over 10 years of experience working with Data Analytics, Data/AI Governance, Cloud Architecture, Digital Transformation & Change Management at companies such as Mastercard Inc, Accenture and DBS Bank
+* Thank you for visiting my Github portfolio. I am a former Math educator turned Data & AI Innovation & Solutions Leader 
+* I have over 10 years of experience working with Data Analytics, Data/AI Governance, Cloud Architecture, Digital Transformation & Change Management at the public sector and Fortune 500 companies such as HP and Mastercard
 * My interests lie in applications of Artificial Intelligence in real-world use cases. The rise of Generative & Agentic AI platforms are gamechangers in daily work productivity
 * I'm constantly updating this portfolio with new content and learning new stuff daily.
-* I'm also developing my proficiency in leveraging low-code tools such as Power Platform, n8n and Notion to simplify manual and repetitive tasks on daily office applications
+* I'm also developing my proficiency in leveraging tools such as n8n, Notion and Claude Code to simplify manual and repetitive tasks on daily office applications
 
 
 #### Let's connect! 🤝
@@ -86,6 +86,8 @@
 
 # Github Stats
 ![Aziz's GitHub stats](https://github-stats-extended.vercel.app/api?username=aziz0519&show_icons=true&theme=tokyonight)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aziz0519&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=tokoyonight)](https://github.com/anuraghazra/github-readme-stats)
 
