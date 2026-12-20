@@ -85,9 +85,10 @@
 ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white&logoSize=auto)
 
 # Github Stats
-![Aziz's GitHub stats](https://github-stats-extended.vercel.app/api?username=aziz0519&show_icons=true&theme=tokyonight)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aziz0519&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+
+[![Aziz's WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=aziz0519)](https://wakatime.com/@alan)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=tokoyonight)](https://github.com/anuraghazra/github-readme-stats)
 
