@@ -37,7 +37,7 @@
 ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515)
 ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
 
-#### Data and AI
+#### AI Frameworks and Automation Tools
 ![LangChain](https://img.shields.io/badge/langchain-%231C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/langgraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
 ![Ollama](https://img.shields.io/badge/ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white)
@@ -94,5 +94,5 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=aziz0519&theme=gruvbox&hide_border=true&count_private=true)
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=gruvbox&hide_border=true)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aziz0519&layout=compact&theme=gruvbox&hide_border=true&count_private=true)
 
