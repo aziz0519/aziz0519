@@ -61,13 +61,14 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![AWSGlue](https://img.shields.io/badge/AWSGlue-%6b7280.svg?style=for-the-badge&logo=AWS%20Glue&logoColor=white)
+![AWSGlue](https://img.shields.io/badge/AWS%20Glue-6b7280.svg?style=for-the-badge&logo=AWS%20Glue&logoColor=white)
 
 
 #### Data Visualization and System Design Tools
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
 ![PBi](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white)
 ![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=Looker&logoColor=white)
+![QuickSight](https://img.shields.io/badge/QuickSight-6b7280?style=for-the-badge&logo=QuickSight&logoColor=white)
 ![Drawio](https://img.shields.io/badge/drawio-%23F08705.svg?style=for-the-badge&logo=diagrams.net&logoColor=white)
 
 #### Hyperscalers and Enterprise Data Platforms
