@@ -87,6 +87,7 @@
 #### Monitoring and Observability Tools
 ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-%23E6522C.svg?style=for-the-badge&logo=Prometheus&logoColor=white)
+![Cloudwatch](https://img.shields.io/badge/CloudWatch-%6b7280.svg?style=for-the-badge&logo=CloudWatch&logoColor=white)
 ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white&logoSize=auto)
 
 # Github Stats
