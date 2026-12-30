@@ -68,6 +68,7 @@
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
 ![PBi](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white)
 ![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=Looker&logoColor=white)
+![Superset](https://img.shields.io/badge/Apache%20Superset-0072C6?style=for-the-badge&logo=apachesuperset&logoColor=white)
 ![QuickSight](https://img.shields.io/badge/QuickSight-6b7280?style=for-the-badge&logo=QuickSight&logoColor=white)
 ![Drawio](https://img.shields.io/badge/drawio-%23F08705.svg?style=for-the-badge&logo=diagrams.net&logoColor=white)
 
